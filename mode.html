@@ -1,0 +1,120 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Checkpoint 2</title>
+</head>
+<body>
+
+    <!-- 1. Create the navbar -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- The Home Section can act as a simple hero section -->
+        <section id="home">
+            <h1>Welcome to My Portfolio</h1>
+            <p>A demonstration of HTML structure using semantic tags.</p>
+        </section>
+
+        <!-- 2. Create the “about” section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a web development student currently learning HTML, CSS, and Git.
+                This page uses modern semantic HTML5 tags like <code>&lt;header&gt;</code>, 
+                <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;article&gt;</code>.
+            </p>
+            <!-- Add a video/audio element (audio example used here) -->
+            <article>
+                <h3>A Quick Greeting (Audio Example)</h3>
+                <!-- Note: You must replace 'greeting.mp3' with a path to a real audio file you host -->
+                <audio controls>
+                    <source src="greeting.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </article>
+        </section>
+
+        <!-- 2. Create the “work” section -->
+        <section id="work">
+            <h2>My Work</h2>
+            <p>Here are a few projects I've worked on (as a list):</p>
+            <!-- Use a list -->
+            <ul>
+                <li>Project 1: A restaurant menu built purely with HTML lists and sections.</li>
+                <li>Project 2: A contact form using inputs and labels.</li>
+                <li>Project 3: A simple webpage demonstrating Git commands.</li>
+            </ul>
+        </section>
+
+        <!-- 2. Create the “resume” section -->
+        <section id="resume">
+            <h2>Resume & Skills</h2>
+            <p>Here are my technical skills represented in a table:</p>
+            <!-- Use a table -->
+            <table>
+                <caption>Technical Skills Matrix</caption>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Skills</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Languages</td>
+                        <td>HTML5, basic JavaScript</td>
+                    </tr>
+                    <tr>
+                        <td>Tools</td>
+                        <td>Git, VS Code, Chrome DevTools</td>
+                    </tr>
+                    <tr>
+                        <td>Concepts</td>
+                        <td>Semantic HTML, Forms, Lists</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- 2. Create the “contact” section (using HTML Forms) -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Send me a message using the form below:</p>
+            
+            <!-- Use an HTML Form -->
+            <form action="submit_form.php" method="POST">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- 3. Create the page footer. -->
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+        <p><a href="#home">Back to Top</a></p>
+    </footer>
+
+</body>
+</html>
